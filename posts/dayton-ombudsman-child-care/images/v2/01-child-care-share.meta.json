@@ -1,0 +1,11 @@
+{
+  "title": "Child care’s share of the Dayton ombudsman’s work",
+  "caption": "Percent of records, yearly, 1997 to June 2026. 2026 covers January to June only. The office withholds any count under 3, so in 12 of the years the true share may be up to 2 records higher.",
+  "source": "Dayton Ombudsman Office open data",
+  "source_ids": [],
+  "alt": "Line chart of child care as a share of the Dayton ombudsman’s work, 1997 to June 2026. The blue line, the share of cases investigated, stays under 2% until 2012. It dips to 1.9% in 2020, climbs to 12.0% in 2023, and reaches 18.2% in the first half of 2026. The orange line, the share of everything that came in, cases and referral calls, has a similar shape but sits lower, and ends at 8.9%.",
+  "width": "column",
+  "data_through": "2026-06-30",
+  "cadence": "yearly",
+  "method_link": null
+}

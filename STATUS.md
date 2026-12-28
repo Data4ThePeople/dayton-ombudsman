@@ -92,3 +92,4 @@ None. 2c, 2d and 2e were re-run and re-confirmed on 2026-09-21 after the office'
   one idea each.
 - 2026-09-21 Dropped the teaser's final hook paragraph. It dangled. Part two now ends on
   the OBBB consequence, which is concrete and does the same job.
+- 2026-12-28 Redesign: dayton-ombudsman-child-care moved to the new site design (1 pictures, titles, captions and alt text). Later edits on the live page were copied into POST.md first. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.

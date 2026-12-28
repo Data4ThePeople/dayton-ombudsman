@@ -31,7 +31,7 @@ So what does an ombudsman office do? Think of your ombudsman office (if you have
 
 One difference from the concierge desk. The ombudsman is neutral. They are not by definition on your side, they are on the side of a fair process, and when they look into a complaint and find the agency did nothing wrong, they say so. In Dayton that happens about four times in ten.
 
-In short, the ombudsman's office is the help desk for people who really need help. And the fact that these offices live in obscurity is likely because these people who are really struggling to navigate the complexity of social benefits programs also live in obscurity.
+In short, **the ombudsman's office is the help desk for people who really need help.** And the fact that these offices live in obscurity is likely because these people who are really struggling to navigate the complexity of social benefits programs also live in obscurity.
 
 But the offices that exist toil away to help people each and every day. It turns out I have connections to Dayton's ombudsman office, so I have learned much about its inspirational work over the past few weeks. Dayton opened its office in 1971, one of the first cities and counties in the country to do it. And more importantly for me, it has nearly 30 years of data on the calls it has received, meticulously documented by hand as if it knew one day technology would catch up to its processes, and give it the ability to tell the stories of the Dayton community.
 
@@ -39,9 +39,10 @@ And so, with permission from the office, I analyzed their data. And what I found
 
 Meanwhile, as I was working on this, Child Care Aware of America put out its 2025 price report. In Ohio, infant care in a center runs $13,780 a year before any subsidy. That is 40 percent of what a typical single parent in this state takes home. No wonder families need subsidies, and no wonder so many of them end up at the ombudsman's door.
 
-![Line chart. Child care as a share of the cases the Dayton ombudsman investigated, 1997 to June 2026. The line stays under 2 percent until 2012, then drifts up. It dips to 1.9 percent in 2020, climbs to 12.0 percent in 2023, and reaches 18.2 percent in the first half of 2026. A second line shows child care as a share of everything that came in, cases and referral calls together. It has the same shape but sits lower, and ends at 8.9 percent.](images/01-child-care-share.png)
+#### Child care’s share of the Dayton ombudsman’s work
 
-*Dayton Ombudsman Office records, 1997 to June 2026, shared with permission. 2026 covers January to June only.*
+![Line chart of child care as a share of the Dayton ombudsman’s work, 1997 to June 2026. The blue line, the share of cases investigated, stays under 2% until 2012. It dips to 1.9% in 2020, climbs to 12.0% in 2023, and reaches 18.2% in the first half of 2026. The orange line, the share of everything that came in, cases and referral calls, has a similar shape but sits lower, and ends at 8.9%.](images/v2/01-child-care-share.png)
+*Dayton Ombudsman Office records, 1997 to June 2026, shared with permission. 2026 covers January to June only. The office withholds any count under 3, so in 12 of the years the true share may be up to 2 records higher.*
 
 Now, to be clear, these are usually not calls complaining about a provider. Rather, these are calls trying to understand how to qualify for subsidies offered by the state. You see, back in 2023 child care subsidies were actually expanded in Ohio. That's a good thing on paper. But when you dig into it, the expansion was very small. It wasn't designed to get to all the people that could technically now qualify. But what it did do (in my view) was likely give people hope that they could qualify. And so, my best reconstruction of what happened was that the Montgomery County Department of Job and Family Services (JFS) was likely inundated with calls. I can't verify this since I don't have their data. But I do have the ombudsman's data. People reach that office after the official process has failed them, so a rise in calls is a sign that the process for getting answers about eligibility isn't working as designed.
 
