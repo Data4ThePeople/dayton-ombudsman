@@ -56,6 +56,8 @@ To be fair, the child care data I showed above is a small quantity of data. Thou
 
 ## Where this comes from
 
+::: spacer 5px
+
 The numbers come from the Dayton Ombudsman Office's own records, January 1997 through June 2026, shared with permission. The office hides any count under three, so that no one can be picked out of a small group. A blank in their files means unknown. It does not mean zero. Everything else I used is below.
 
 On what an ombudsman is, and the three kinds:
